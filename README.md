@@ -2,7 +2,7 @@
 
 A Mobile app for the charity Time bank of india!
 
-** Live Demo:** [https://time-bank-app.vercel.app](https://time-bank-app.vercel.app)
+Its Up rn -> [https://time-bank-app.vercel.app](https://time-bank-app.vercel.app)
 
 ---
 
