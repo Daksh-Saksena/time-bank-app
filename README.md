@@ -1,6 +1,6 @@
 #  Time Bank App
 
-A modern cross-platform application built with web technologies and native mobile support.
+A Mobile app for the charity Time bank of india!
 
 ** Live Demo:** [https://time-bank-app.vercel.app](https://time-bank-app.vercel.app)
 
